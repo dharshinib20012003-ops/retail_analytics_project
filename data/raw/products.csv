@@ -1,0 +1,26 @@
+product_id,product_name,category,unit_price
+101,Laptop,Electronics,77368.3
+102,Smartphone,Electronics,31439.36
+103,Headphones,Electronics,85207.43
+104,Smartwatch,Electronics,19945.39
+105,Tablet,Electronics,37262.08
+106,T-Shirt,Apparel,2217.92
+107,Jeans,Apparel,718.01
+108,Jacket,Apparel,2662.4
+109,Sneakers,Apparel,1599.46
+110,Cap,Apparel,2830.66
+111,Mixer,Home,3702.83
+112,Cookware Set,Home,1674.68
+113,Bedsheet,Home,5274.95
+114,Lamp,Home,2137.94
+115,Curtain,Home,3689.27
+116,Rice 5kg,Grocery,113.2
+117,Cooking Oil 1L,Grocery,574.19
+118,Atta 10kg,Grocery,614.98
+119,Sugar 1kg,Grocery,370.87
+120,Tea 250g,Grocery,860.26
+121,Face Wash,Beauty,2203.3
+122,Shampoo,Beauty,1812.66
+123,Perfume,Beauty,1826.08
+124,Lipstick,Beauty,742.14
+125,Sunscreen,Beauty,1692.52
